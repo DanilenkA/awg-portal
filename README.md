@@ -1,5 +1,21 @@
 # AWG-PORTAL
 
+> [!WARNING]
+> **Проект закрыт и больше не поддерживается ни в каком виде.**
+>
+> Замена: [portalAWG3](https://github.com/DanilenkA/awg3-portal) — новый портал
+> для WireGuard и AmneziaWG. Актуальный релиз:
+> [v1.0.3](https://github.com/DanilenkA/awg3-portal/releases/tag/v1.0.3).
+>
+> Обновлений, исправлений ошибок и security-поддержки для `awg-portal` v2 нет.
+> Репозиторий переведён в архив; теги и релизы v2.x остаются только как
+> исторические артефакты. Новые установки и миграцию ведите по документации
+> нового проекта.
+>
+> **This project is discontinued and unsupported in any form.** Use
+> [portalAWG3](https://github.com/DanilenkA/awg3-portal) instead. There will be
+> no fixes, updates, or security support for this repository.
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
 ![GitHub last commit](https://img.shields.io/github/last-commit/DanilenkA/awg-portal/main)
 [![Go Report Card](https://goreportcard.com/badge/github.com/DanilenkA/awg-portal)](https://goreportcard.com/report/github.com/DanilenkA/awg-portal)
