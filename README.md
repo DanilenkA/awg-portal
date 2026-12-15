@@ -5,7 +5,7 @@
 >
 > Замена: [portalAWG3](https://github.com/DanilenkA/awg3-portal) — новый портал
 > для WireGuard и AmneziaWG. Актуальный релиз:
-> [v1.0.3](https://github.com/DanilenkA/awg3-portal/releases/tag/v1.0.3).
+> [latest](https://github.com/DanilenkA/awg3-portal/releases/latest/download).
 >
 > Обновлений, исправлений ошибок и security-поддержки для `awg-portal` v2 нет.
 > Репозиторий переведён в архив; теги и релизы v2.x остаются только как
